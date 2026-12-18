@@ -1,34 +1,3 @@
-# Hi, I'm Dylan! 👋
-
-<table>
-<tr>
-<td width="190" valign="top">
-<img src="./assets/dylaneverett_portrait.jpg" width="180"/>
-</td>
-<td valign="middle">
-
-### Aerospace Engineering Student | Virginia Tech
-
-Interested in aerospace engineering, spacecraft systems, and propulsion.
-
-I enjoy developing engineering simulations, solving technical problems, and coding in my free time.
-
-<a href="www.linkedin.com/in/dylanjeverett">
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg"
-       width="18" height="18" align="center" alt="LinkedIn"/>
-  LinkedIn
-</a> &emsp; · &emsp; <a href="dylanje6@gmail.comL">
-  <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mail.svg"
-       width="18" height="18" align="center" alt="Email"/>
-  Email
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
 ## 👨‍💻 Engineering Projects
 
 ### 🚀 Aerospace Engineering
