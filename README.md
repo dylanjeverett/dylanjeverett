@@ -2,7 +2,7 @@
 
 ### 🚀 Aerospace Engineering
 
-- [**Aerospace Python Projects**](TO BE ADDED)  
+- [**Aerospace Python Projects**](https://github.com/dylanjeverett/aerospace-python-projects)
   Collection of Python scripts developed in accordance with Virginia Tech AOE 4414: Computer-Aided Space Mission Analysis for coordinate transformations, satellite power systems, and satellite calculations.
 
 ### ⚙️ Control Systems & Simulation
